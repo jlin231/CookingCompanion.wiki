@@ -18,7 +18,7 @@
 
 * Logs in a user
 
-```DELETE /api/auth``
+```DELETE /api/auth```
 
 * Logs out a user
 
