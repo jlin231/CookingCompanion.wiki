@@ -10,7 +10,7 @@
 
 * Returns all recipes
 
-```GET /api/recipes/:receipeId```
+```GET /api/recipes/:recipeId```
 
 * Returns details on specific recipe based on id
 
@@ -18,13 +18,13 @@
 
 * Creates a new recipe
 
-```PUT /api/receipes```
+```PUT /api/recipes```
 
 * Updates a receipe
 
-```DELETE /api/receipes```
+```DELETE /api/recipes```
 
-* Creates a new receipe
+* Creates a new recipe
 
 
 ## Ingredients
