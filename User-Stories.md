@@ -25,10 +25,21 @@
 * As a logged in user, I want to be able to create new Recipes. When logged in I can create a new recipe by clicking a button inputting ingredients and instructions on a separate page. 
 
 ## Read Recipes
-* As a logged in or logged out user, I want to be able to view the recipes. There will be an home page where all the recipes are displayed information on each one. 
-
+* As a logged in or logged out user, I want to be able to view the recipes. There will be an home page where all the recipes are displayed information on each one. There will also be an individual recipe page for viewing steps and ingredients for each recipe. 
 
 ## Updating Recipes
-
+* As a logged in user, I want to be able to update the recipe instructions and steps. There will be a page where the steps can be edited directly if they are the owner. 
 
 ## Deleting Recipes 
+* As a logged in user, I want to be able to delete my owned recipes. There will be a button on the single recipe's page to delete the recipe if they are the owner. 
+
+## Ingredients
+
+## Create Ingredients
+* As a logged in user, I want to be able to create new ingredients and add them to a recipe. When logged in I can create a new ingredient and add them to my own recipes. 
+
+## Updating Ingredients
+* As a logged in user, I want to be able to update the recipe ingredients. There will be a page where you can edit your own recipe's existing ingredients. 
+
+## Deleting Recipes 
+* As a logged in user, I want to be able to delete the ingredients from my own recipes. 
