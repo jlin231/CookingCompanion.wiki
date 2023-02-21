@@ -41,5 +41,5 @@
 ## Updating Ingredients
 * As a logged in user, I want to be able to update the recipe ingredients. There will be a page where you can edit your own recipe's existing ingredients. 
 
-## Deleting Recipes 
-* As a logged in user, I want to be able to delete the ingredients from my own recipes. 
+## Deleting Ingredients 
+* As a logged in user, I want to be able to delete the ingredients from my own recipes. There will be a button on the single recipe's page to delete the specific ingredient if they are the owner. 
